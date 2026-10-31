@@ -20,10 +20,17 @@
 3. 检查用户的个人笔记存储路径（Vault 目录）：
    - 检查是否存在 `~/Vault/MyObsidian`、`~/Documents/Obsidian` 或 `~/Vault`。
    - 若不存在，默认创建并映射至 `~/Documents/AI_Workspace/`。
+   - 预先创建标准工作流子目录：
+     - `<Vault>/CLI Chats`
+     - `<Vault>/English/Sentence Analysis`
+     - `<Vault>/English/Chat Translation`
+     - `<Vault>/English/Article Deconstructions`
+     - `<Vault>/YouTube Digests/Raw Transcripts`
+     - `<Vault>/Learning Maps`
 
 ### 阶段 2：安全分发与路径对齐 (Deploy & Path Adaptation)
-1. 将当前目录下的 `skills/*` 复制到对应的技能根目录中（例如 `~/.gemini/config/skills/`）。
-2. 将当前目录下的 `rules/*` 复制到对应的规则目录中（例如 `~/.gemini/config/rules/`）。
+1. 将当前目录下的 `skills/*` 部署到对应的技能根目录中（例如 `~/.gemini/config/skills/`）。
+2. 将当前目录下的 `rules/*` 部署到对应的规则目录中（例如 `~/.gemini/config/rules/`）。
 3. 自动扫描复制过去的文件，将其中占位符 `${VAULT_DIR:-$HOME/Documents/AI_Workspace}` 替换为用户的真实笔记目录。
 4. 保证目标脚本具有正确的执行权限 (`chmod +x ...`)。
 
@@ -32,9 +39,13 @@
 ```bash
 ls -la <目标技能目录>
 ```
-确保包含的 12 项技能全部处于就绪状态。
+确保包含的 17 项技能全部处于就绪状态。
 
 ### 阶段 4：生成给用户的就绪汇报 (User Report)
 执行完毕后，以用户当前的交互语言（全球英文用户默认使用 English，中文用户使用中文）向用户汇报交付矩阵与常用技能快捷指令表：
 1. 安装的目标路径与完成状态。
-2. 常用技能的触发方式（如：`tdd:` 触发 TDD 与架构守护、`council:` 触发决策委员会、`>` 触发地道英语口语翻译、`zack:` 触发认知地图、`lucky:` 触发语音纠错大管家）。
+2. 常用技能的触发方式：
+   - 软件工程：`dev-team:` 启动装配线、`grill:` 代码红队盘问、`tdd:` / `架构` 启动 TDD 与架构守护、`nlpm:` 质检提示词
+   - 认知决策：`council:` 启动决策委员会、`logic:` 逻辑假设审查、`zack:` 10 维认知地图、`decode:` 长文拆解
+   - 语言视听：`# <句子>` / `精读` 英语长难句拆解、`digest:` 视频字幕精读、`>` 日常聊天美式英语翻译
+   - 系统治理：`lucky` / `大管家` 语音纠错任务收敛、`compress:` 上下文换窗口接力、`清理vmark` 标签治理、`打开聊天记录` 会话查看

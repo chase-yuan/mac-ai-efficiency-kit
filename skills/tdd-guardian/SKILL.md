@@ -1,6 +1,6 @@
 ---
 name: tdd-guardian
-description: "Trigger when user says 'tdd:', 'dev:', '工程:', 'tdd', 'test-driven:', '架构决策', or asks to write/refactor code with engineering rigor. Enforces Li Xiaolai's TDD + ADR engineering protocol: intercepts bare coding, records MADR architecture decisions, synthesizes 4-dimensional orthogonal boundary test matrices (Input Domain, Environmental Friction, State & Concurrency, Scale & Temporal), enforces physical RED/GREEN test execution gates, and guarantees zero-mock regression protection."
+description: "Trigger when user says '架构', '架构:', 'arch:', 'tdd:', 'dev:', '工程:', 'tdd', 'test-driven:', '架构决策', or asks to write/refactor code with engineering rigor. Enforces Li Xiaolai's TDD + ADR engineering protocol: intercepts bare coding, records MADR architecture decisions, synthesizes 4-dimensional orthogonal boundary test matrices (Input Domain, Environmental Friction, State & Concurrency, Scale & Temporal), enforces physical RED/GREEN test execution gates, and guarantees zero-mock regression protection."
 ---
 
 # TDD Guardian: Test-Driven Development & ADR Engineering Engine
@@ -9,7 +9,7 @@ description: "Trigger when user says 'tdd:', 'dev:', '工程:', 'tdd', 'test-dri
 
 | Trigger | Mode | Input Target | Deterministic Action |
 | :--- | :--- | :--- | :--- |
-| `tdd:` / `dev:` / `工程:` | Full-Cycle Engineering Gate | Natural-language feature/bugfix requirement | Execute 4-phase protocol: MADR generation, 4D boundary matrix test synthesis, RED gate verification, GREEN implementation gate |
+| `架构` / `架构:` / `arch:` / `tdd:` / `dev:` / `工程:` | Full-Cycle Engineering Gate | Natural-language feature/bugfix requirement | Execute 4-phase protocol: MADR generation, 4D boundary matrix test synthesis, RED gate verification, GREEN implementation gate |
 | `tdd:adr` / `adr:` | Architecture Decision Record | Architectural trade-off requirement | Intercept code changes; generate `docs/adr/000X-<slug>.md` using MADR schema; record Context, Decision, and Trade-offs |
 | `tdd:matrix` / `matrix:` | Boundary Matrix Derivation | Target function, API, or CLI specification | Construct 4-dimensional orthogonal boundary matrix; output explicit test cases covering zero/null, friction, state, and scale |
 | `tdd:verify` / `test-run:` | Zero-Mock Physical Gate | Test suite directory (`tests/`) | Execute test runner via shell; assert exit code 0; emit physical verification evidence table |

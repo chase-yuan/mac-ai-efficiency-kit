@@ -317,6 +317,8 @@ def run_cleaner(keep_count: int = 5, dry_run: bool = False, interval: float = MI
                     final_tabs.append(tab)
                     final_tab_ids.append(tid)
 
+            final_count = len(final_tabs)
+
             if len(final_tab_ids) != len(set(final_tab_ids)):
                 return {"status": "FAIL", "message": "Duplicate tab IDs detected in final state"}
 

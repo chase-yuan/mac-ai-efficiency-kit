@@ -1,4 +1,5 @@
----description: System hard invariants, behavioral protocols, verification contracts, and silent delivery standards.
+---
+description: System hard invariants, behavioral protocols, verification contracts, and silent delivery standards.
 always_on: true
 ---
 # SYSTEM HARD INVARIANTS & BEHAVIORAL PROTOCOL
@@ -76,14 +77,14 @@ always_on: true
   | Modality & Input Type | Proposition Density Metric ($N$) | Output Volume & Structure Scaling | Mandatory Core Deliverables |
   | :--- | :--- | :--- | :--- |
   | **Code Bugfix / Refactor** | $N \le 2$ defect nodes / AST fixes | Minimal diff ($\le 20$ lines) + concise verification table | Target file URI, diff block, 6-column evidence table |
-  | **Technical Spec / RFC** | $N = 3	ext{–}5$ architectural axioms | 600–1,500 words (CJK: 1.5k–4k chars) | Core axioms, API schemas, sequence/ASCII diagrams, test matrix |
-  | **Focused Lecture / Essay** | $N = 6	ext{–}12$ core propositions | 1,800–3,500 words (CJK: 4.5k–9k chars) | Full TOC, 4-layer proposition analysis, concept map, GUI focus |
+  | **Technical Spec / RFC** | $N = 3–5$ architectural axioms | 600–1,500 words (CJK: 1.5k–4k chars) | Core axioms, API schemas, sequence/ASCII diagrams, test matrix |
+  | **Focused Lecture / Essay** | $N = 6–12$ core propositions | 1,800–3,500 words (CJK: 4.5k–9k chars) | Full TOC, 4-layer proposition analysis, concept map, GUI focus |
   | **Deep Treatise / Multi-Speaker Media** | $N \ge 13$ distinct propositions | 3,500–8,000+ words (CJK: 9k–20k+ chars) | Lossless monograph, timestamped evidence per $p_i$, dialectical synthesis |
 - **Proposition Grounding Invariant**:
   - Extract all non-redundant core propositions $\mathbb{P} = \{p_1, \dots, p_N\}$.
   - For each $p_i$, instantiate the 4-part proof tuple: `[Claim + Mechanism + Verbatim Proof + Engineering Implication]`.
   - Zero Artificial Padding: Discard conversational filler, redundant phrasing, and preamble without reducing analytical depth for valid propositions.
-  - Zero Lossy Truncation: Guarantee 100% proposition coverage ($orall p \in \mathbb{P}$, $p$ is fully instantiated in the deliverable).
+  - Zero Lossy Truncation: Guarantee 100% proposition coverage ($\forall p \in \mathbb{P}$, $p$ is fully instantiated in the deliverable).
 - **Deterministic 6-Step Delivery Sequence**:
   1. Ingest raw input and persist to local storage (`/Raw Transcripts/` or target workspace).
   2. Enforce language parity (bilingual / source language preservation).
