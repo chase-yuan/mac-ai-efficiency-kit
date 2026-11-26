@@ -74,15 +74,15 @@ flowchart TD
 
 ---
 
-## Asset Manifest (17 Production-Ready Skills)
+## Asset Manifest (19 Production-Ready Skills)
 
 ### 1. Software Engineering & Architecture
 
 | Skill Name | Mission & Engineering Deliverables | Triggers / Shortcuts |
 | :--- | :--- | :--- |
-| `dev-team` **(New)** | **Autonomous Multi-Agent Engineering Assembly Line**: Orchestrates complex tasks across strictly isolated roles (Scout, Planner, Tester, Coder, Auditor, Releaser). Enforces Red-Before-Green gate, refute-mode audits, and single release authority. | `dev-team:`, `dev-team`, `开发团队`, `流水线开发` |
-| `grill` **(New)** | **Adversarial Codebase Red-Team Interrogation**: Conducts structural interrogation across concurrency hazards, boundary leaks, untrusted input isolation, and single-point failure modes with physical line numbers and drop-in code fixes. | `grill:`, `grill`, `盘问代码`, `代码审计`, `代码红队` |
-| `tdd-guardian` | **Autonomous TDD & MADR Architectural Protocol**: Enforces Li Xiaolai's exact engineering protocol: Zero bare code without failing tests, Markdown Architectural Decision Records (`docs/adr/`), 4-dimensional orthogonal boundary matrix, physical verification contract, and Git atomic commits. | `架构`, `架构:`, `arch:`, `tdd:`, `dev:`, `工程:` |
+| `dev-team` | **Autonomous Multi-Agent Engineering Assembly Line**: Orchestrates complex tasks across strictly isolated roles (Scout, Planner, Tester, Coder, Auditor, Releaser). Enforces Red-Before-Green gate, refute-mode audits, and single release authority. | `dev-team:`, `dev-team`, `开发团队`, `流水线开发` |
+| `grill` | **Adversarial Codebase Red-Team Interrogation**: Conducts structural interrogation across concurrency hazards, boundary leaks, untrusted input isolation, and single-point failure modes with physical line numbers and drop-in code fixes. | `grill:`, `grill`, `盘问代码`, `代码审计`, `代码红队` |
+| `tdd-guardian` **(Updated)** | **Autonomous TDD, Pre-Flight & Security Gate**: Enforces Li Xiaolai's TDD + ADR protocol plus pre-flight environment/DOM probing, multi-candidate failover, and pre-delivery SSRF/CORS/concurrency/bounded-cache checks. | `架构`, `arch:`, `tdd:`, `dev:`, `做个小工具`, `写个插件`, `写个脚本` |
 | `nlpm` | **Natural-Language Quality Gate**: Enforces Li Xiaolai's NLPM standard on prompt and skill artifacts. Executes 100-point linting and enforces a strict $\ge 95/100$ quality threshold. | `nlpm:`, `/nlpm:score`, `提示词质检`, `优化Prompt` |
 
 ### 2. Cognitive & Decision Engines
@@ -100,9 +100,11 @@ flowchart TD
 
 | Skill Name | Mission & Engineering Deliverables | Triggers / Shortcuts |
 | :--- | :--- | :--- |
-| `english-sentence-analyzer` **(New)** | **Sentence Anatomy & Deep Linguistic Deconstruction**: Delivers GA/RP IPA phonetic transcription, stress and connected speech guide, dual literal/idiomatic translations, syntax tree analysis, and CEFR B2+ vocabulary tables. | `sentence-analyze:`, `精读`, `分析句子`, Prefix `#`, `//` |
-| `youtube-digest` **(New)** | **Video Subtitle Distillation Engine**: Grounded in Mortimer Adler's analytical reading and John Sweller's cognitive load ratio. Ingests local `.srt/.vtt/.txt` subtitles, purging conversational fluff while preserving real-world anchors. | `digest:`, `yt:`, `整理字幕`, `视频精读`, `分析字幕` |
+| `english-sentence-analyzer` | **Sentence Anatomy & Deep Linguistic Deconstruction**: Delivers GA/RP IPA phonetic transcription, stress and connected speech guide, dual literal/idiomatic translations, syntax tree analysis, and CEFR B2+ vocabulary tables. | `sentence-analyze:`, `精读`, `分析句子`, Prefix `#`, `//` |
+| `youtube-digest` | **Video Subtitle Distillation Engine**: Grounded in Mortimer Adler's analytical reading and John Sweller's cognitive load ratio. Ingests local `.srt/.vtt/.txt` subtitles, purging conversational fluff while preserving real-world anchors. | `digest:`, `yt:`, `整理字幕`, `视频精读`, `分析字幕` |
 | `zh-en-chat-translator` | **Colloquial Chat Translator**: Translates colloquial Chinese into idiomatic American English, delivering 1 recommended version plus 6–10 tone variations with automatic `pbcopy` integration. | Prefix `>`, `.`, `【中文】` |
+| `mochi-speaking-coach` **(New)** | **SLA-Grounded Speaking Review Coach**: Extracts recent speaking sessions from Mochi.app, runs Swain/Schmidt interlanguage gap analysis, generates Krashen `i+1` upgrades, writes target expressions back into Mochi, and archives Obsidian review notes. | `复盘Mochi`, `复盘口语`, `mochi-review`, `mochi-coach` |
+| `audible-study-partner` **(New)** | **Local-First Audiobook Study Companion**: Auto-sniffs active browser reader tabs in `< 15ms`, extracts clean English chapter text, leads Socratic/Feynman discussions, and exports chapter vocabulary cleanly for Anki. | `讨论第<N>章`, `考考我`, `audible-study`, `audible-discuss` |
 
 ### 4. macOS Native Productivity & Governance
 
@@ -134,6 +136,12 @@ cd mac-ai-efficiency-kit
 # Or Symlink Mode (ideal for developers; subsequent `git pull` updates all skills dynamically):
 ./install.sh --link
 ```
+
+---
+
+## Companion Open-Source Tools
+
+- **[ig-english-cc](https://github.com/chase-yuan/ig-english-cc)**: Zero-backend Edge/Chrome extension that adds YouTube-style selectable pure English subtitles and one-click `.txt` transcript export to Instagram Web (BYOK free Groq Whisper).
 
 ---
 

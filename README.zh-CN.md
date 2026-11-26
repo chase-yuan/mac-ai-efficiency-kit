@@ -73,15 +73,15 @@ flowchart TD
 
 ---
 
-## 资产清单 (Asset Manifest - 17 项全量技能)
+## 资产清单 (Asset Manifest - 19 项全量技能)
 
 ### 1. 软件工程与架构纪律 (Software Engineering & Architecture)
 
 | 技能名称 | 核心职责与工程交付标准 | 触发前缀 / 快捷指令 |
 | :--- | :--- | :--- |
-| `dev-team` **(新)** | **李笑来多 Agent 自主工程装配线**：Scout、Planner、Tester、Coder、Auditor、Releaser 六角色严格上下文隔离，执行红灯先于绿灯门禁、驳斥模式审计与单一发布人提交。 | `dev-team:`、`dev-team`、`开发团队`、`流水线开发` |
-| `grill` **(新)** | **代码库多维红队盘问引擎**：对目标工程执行并发死锁、状态边界漂移、输入注入隔离与单点失败模式对抗盘问，输出带真实行号与替换代码的缺陷清单。 | `grill:`、`grill`、`盘问代码`、`代码审计`、`代码红队` |
-| `tdd-guardian` | **自动化 TDD 与架构决策守护者**：严格复刻李笑来工程规范：零红灯不写代码、Markdown 架构决策记录（`docs/adr/`）、四维正交边界矩阵覆盖、物理命令验收与 Git 原子提交。 | `架构`、`架构:`、`arch:`、`tdd:`、`dev:`、`工程:` |
+| `dev-team` | **李笑来多 Agent 自主工程装配线**：Scout、Planner、Tester、Coder、Auditor、Releaser 六角色严格上下文隔离，执行红灯先于绿灯门禁、驳斥模式审计与单一发布人提交。 | `dev-team:`、`dev-team`、`开发团队`、`流水线开发` |
+| `grill` | **代码库多维红队盘问引擎**：对目标工程执行并发死锁、状态边界漂移、输入注入隔离与单点失败模式对抗盘问，输出带真实行号与替换代码的缺陷清单。 | `grill:`、`grill`、`盘问代码`、`代码审计`、`代码红队` |
+| `tdd-guardian` **(升级)** | **自动化 TDD、前置探查与安全门禁**：复刻李笑来 TDD + ADR 规范，并强制前置探查本机环境/端口与外部真实样本，交付前自动过 SSRF/CORS/并发/有界缓存门禁。 | `架构`、`arch:`、`tdd:`、`dev:`、`做个小工具`、`写个插件`、`写个脚本` |
 | `nlpm` | **李笑来自然语言编程质检门禁**：对任何 Prompt、Skill 或 Agent 规范执行 100 分制静态代码质检，拦截模糊量词与无效修饰，守护 95+ 分数门禁。 | `nlpm:`、`/nlpm:score`、`提示词质检`、`优化Prompt` |
 
 ### 2. 高阶认知与对抗决策 (Cognitive & Decision Engine)
@@ -99,9 +99,11 @@ flowchart TD
 
 | 技能名称 | 核心职责与工程交付标准 | 触发前缀 / 快捷指令 |
 | :--- | :--- | :--- |
-| `english-sentence-analyzer` **(新)** | **英语长难句逐句深度精读**：输出 GA/RP 国际音标、连读与重音标注、直译/意译双轨对照、主谓宾语法树解构与 CEFR B2+ 高阶词汇提炼，归档至笔记库。 | `sentence-analyze:`、`精读`、`分析句子`、前缀 `#`、`//` |
-| `youtube-digest` **(新)** | **视频字幕高保真结构化研读**：结合 Adler 分析阅读法与 Sweller 认知负荷比例，清洗本地 `.srt`/`.vtt`/`.txt` 字幕中的口水话，保留核心推导链与真实案例。 | `digest:`、`yt:`、`整理字幕`、`视频精读`、`分析字幕` |
+| `english-sentence-analyzer` | **英语长难句逐句深度精读**：输出 GA/RP 国际音标、连读与重音标注、直译/意译双轨对照、主谓宾语法树解构与 CEFR B2+ 高阶词汇提炼，归档至笔记库。 | `sentence-analyze:`、`精读`、`分析句子`、前缀 `#`、`//` |
+| `youtube-digest` | **视频字幕高保真结构化研读**：结合 Adler 分析阅读法与 Sweller 认知负荷比例，清洗本地 `.srt`/`.vtt`/`.txt` 字幕中的口水话，保留核心推导链与真实案例。 | `digest:`、`yt:`、`整理字幕`、`视频精读`、`分析字幕` |
 | `zh-en-chat-translator` | **中英日常口语翻译器**：将中文口语即时意译为自然美式英语，提供 1 款推荐版 + 6–10 种语调变体与情境提示，推荐版自动吸入系统剪贴板。 | 前缀 `>`、`.`、`【中文】` |
+| `mochi-speaking-coach` **(新)** | **二语习得口语复盘教练**：直连 Mochi.app 提取口语对话，执行 Swain/Schmidt 中介语差距分析与 Krashen `i+1` 升级，自动回写表达库并归档 Obsidian。 | `复盘Mochi`、`复盘口语`、`mochi-review`、`mochi-coach` |
+| `audible-study-partner` **(新)** | **本地有声书苏格拉底伴读伙伴**：`< 15ms` 自动嗅探浏览器阅读器当前章节，引导深度费曼讨论并一键导出章节文本衔接 Anki 挖词。 | `讨论第<N>章`、`考考我`、`audible-study`、`audible-discuss` |
 
 ### 4. macOS 原生交互与会话治理 (macOS Native Productivity)
 
@@ -133,6 +135,12 @@ cd mac-ai-efficiency-kit
 # 或使用软链接安装（适合开发者，后续执行 git pull 即可让所有技能实时更新）：
 ./install.sh --link
 ```
+
+---
+
+## 配套开源工具 (Companion Tools)
+
+- **[ig-english-cc](https://github.com/chase-yuan/ig-english-cc)**：零后端纯浏览器扩展（Edge / Chrome），在网页刷 Instagram 时提供 YouTube 同款可划词纯英文字幕与一键导出 `.txt` 文稿（自带免费 Groq Key）。
 
 ---
 

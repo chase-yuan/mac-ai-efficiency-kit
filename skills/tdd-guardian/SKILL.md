@@ -1,6 +1,6 @@
 ---
 name: tdd-guardian
-description: "Trigger when user says '架构', '架构:', 'arch:', 'tdd:', 'dev:', '工程:', 'tdd', 'test-driven:', '架构决策', or asks to write/refactor code with engineering rigor. Enforces Li Xiaolai's TDD + ADR engineering protocol: intercepts bare coding, records MADR architecture decisions, synthesizes 4-dimensional orthogonal boundary test matrices (Input Domain, Environmental Friction, State & Concurrency, Scale & Temporal), enforces physical RED/GREEN test execution gates, and guarantees zero-mock regression protection."
+description: "Trigger when user says '架构', '架构:', 'arch:', 'tdd:', 'dev:', '工程:', 'tdd', 'test-driven:', '架构决策', '做个小工具', '写个插件', '写个脚本', or asks to build/refactor a tool, browser extension, local service, or script with engineering rigor. Enforces Li Xiaolai's TDD + ADR engineering protocol: intercepts bare coding, records MADR architecture decisions, synthesizes 4-dimensional orthogonal boundary test matrices (Input Domain, Environmental Friction, State & Concurrency, Scale & Temporal), enforces physical RED/GREEN test execution gates, and guarantees zero-mock regression protection."
 ---
 
 # TDD Guardian: Test-Driven Development & ADR Engineering Engine
@@ -53,6 +53,10 @@ When deriving test cases, the agent MUST explicitly cover all 4 orthogonal dimen
    Any change altering storage format, runtime dependencies, or data contracts MUST generate a Markdown Architecture Decision Record (`docs/adr/000X-<slug>.md`) containing Context, Decision, and Trade-offs Rejected.
 4. **Single-File Locality**:
    The implementation modification footprint MUST remain $\le 3$ files per engineering unit. Reject creating unnecessary factory classes, interfaces, or proxy scaffolding.
+5. **Pre-Flight Environment & External Reality Probe (Zero Guessing)**:
+   Before writing code, probe local ports (`lsof`), binaries, and real external data/DOM shapes. For browser extensions on third-party SPAs, mount interactive overlays on top-level `document.body` (`position: fixed`), bind state strictly by entity ID (immune to DOM reuse), and implement multi-candidate failover for separated media streams.
+6. **Pre-Delivery Security & Resource Hygiene Gate**:
+   Before reporting completion on any local server or browser tool, verify: (a) strict HTTPS/domain allowlists against SSRF and locked-down CORS (no wildcard `*`), (b) upload size caps + per-key concurrency locks + atomic `os.replace()` cache writes, and (c) `document.hidden` timer pause + bounded FIFO/LRU caches.
 
 ---
 
