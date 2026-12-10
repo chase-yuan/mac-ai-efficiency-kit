@@ -44,34 +44,46 @@ flowchart TD
     B -- "YouTube URL (Secondary Convenience)" --> C2["Lightweight Online Fetch<br>• Try manual/auto English captions<br>• If blocked/missing: prompt user for local file (Zero GPU wasted)"]
     C1 --> D["Stage 2: Information Entropy Filtering<br>• Purge 100% of sponsors, channel subscriptions, and small talk<br>• Identify content archetype: Argumentative / Conversational / Procedural"]
     C2 -- "Captions Found" --> D
-    D --> E["Stage 3: Golden-Ratio Analytical Synthesis<br>• Apply matching genre blueprint<br>• Apply Epistemic Attribution Fencing (neutrality without false claims)<br>• Anchor abstract principles to concrete real-world cases<br>• Enforce word count budget (1,200–3,500 words)"]
+    D --> E["Stage 3: Compression-First Analytical Synthesis<br>• Measure source word count first (Micro / Medium / Deep)<br>• Enforce hard compression cap: 25%–40% of source (NEVER > 50%)<br>• Apply Micro Lean Blueprint for < 1,500-word sources; full blueprint for longer ones<br>• Apply Epistemic Attribution Fencing & Zero-Repetition Invariant"]
     E --> F["Stage 4: Dual Delivery & Verification<br>• Write to /YouTube Digests/<Title>.md<br>• Execute macOS 'open' command for instant popup<br>• Emit clickable Markdown link + physical evidence table"]
 ```
 
 ---
 
-## 3. The Golden Ratio Density & Token Budget Standard
+## 3. The Golden Ratio Density & Compression Budget Standard
 
-Avoid both catastrophic failure modes:
+Avoid all three catastrophic failure modes:
 
 | Failure Mode | Symptoms | Root Cause | Skill Invariant Remediation |
 | :--- | :--- | :--- | :--- |
 | **The Fluff Swamp**<br>(Low Density) | Full of *"like", "you know", "in today's video", "don't forget to hit subscribe", sponsor plugs* | Verbatim or light transcription | **Hard Zero-Tolerance**: 100% deletion of greetings, sponsor segments, banter, and repetitive filler. |
 | **The Abstraction Trap**<br>(Hyper-Density) | Dry bullet points: *"Optimize feedback loops. Focus on long-term value. Iterate rapidly."* | Excessive summarization stripping context | **Mandatory Concrete Anchors**: Retain the speaker's specific stories, experiments, numbers, analogies, and operational mechanisms. |
+| **The Bloat / Negative-Compression Trap**<br>(Template Padding) | A 950-word video expanded into a 1,300-word "summary" repeating the same 3 points across Brief, Roadmap, Deep Dive, and Tables | Hardcoded word floors & heavy templates applied to short transcripts | **Hard Compression Cap & Zero-Repetition**: Output MUST stay within **25%–40%** of source word count (**absolute ceiling ≤ 50%**). Every fact/argument appears **once**. |
 
-### Quantified Reading-Time & Word-Count Budgets
+### Source-Scaled Compression & Word-Count Budgets
 
-| Video Duration | Target Reader Time | Word Count Target | Structural Allocation |
-| :--- | :---: | :---: | :--- |
-| **Short** ($\le 15$ min) | 3 – 5 min | **800 – 1,300 words** | 1 Brief + 2–3 Thematic Sections + 1 Concrete Anchor each |
-| **Medium** ($15 – 45$ min) | 6 – 9 min | **1,500 – 2,500 words** | Full Blueprint + 4–6 Thematic Sections + 1–2 Concrete Anchors each |
-| **Deep / Long** ($> 45$ min) | 10 – 15 min | **2,800 – 4,000 words** | Comprehensive Arc + All Major Segments + Nuanced Deep Dives |
+Always size the digest by **source transcript word count** (not just video duration):
+
+| Tier | Source Word Count | Target Compression | Hard Ceiling | Target Output | Structural Allocation |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Micro** ($\le 10$ min) | `< 1,500 words` | **25% – 40%** | **$\le 50\%$** | **200 – 450 words** | **Micro Lean Blueprint** ONLY (Core Thesis + 3–4 tight thematic points w/ anchors + 1–2 quotes). Zero redundant tables or roadmaps. |
+| **Medium** ($10 – 35$ min) | `1,500 – 5,000 words` | **20% – 35%** | **$\le 45\%$** | **500 – 1,400 words** | Genre Blueprint (3–5 sections + concrete anchors; drop any optional section that repeats earlier text). |
+| **Deep / Long** ($> 35$ min) | `> 5,000 words` | **15% – 25%** | **$\le 35\%$** | **1,500 – 3,200 words** | Full Genre Blueprint (Comprehensive Arc + All Major Segments + Nuanced Deep Dives). |
 
 ---
 
 ## 4. Genre-Adaptive Structural Blueprints
 
-Dynamically classify the subtitle content into one of three structural archetypes:
+First check **Source Word Count**:
+- If **`< 1,500` words**, ALWAYS use the **Micro Lean Blueprint** below (regardless of genre) to prevent template bloat.
+- If **`>= 1,500` words**, classify into Archetype A, B, or C.
+
+### Micro Lean Blueprint (Mandatory for Sources `< 1,500` Words)
+*Use when: Short monologues, 3–10 minute explainers, announcements, or concise clips.*
+1. **Frontmatter & Core Thesis (1–2 sentences)**: The single central claim or takeaway, neutrally attributed.
+2. **Key Points (3–4 compact subsections or dense bullets)**: Fold the causal logic and concrete anchors (dates, numbers, names, examples) directly into natural prose—**no** repetitive `Core Proposition / Causal Mechanism / Anchors` sub-labels.
+3. **Standout Quote (1–2 lines, optional)**: Only if the speaker delivers a genuinely memorable line.
+4. **Hard Ban on Boilerplate**: Do **not** generate a Structural Roadmap, Signature Terminology glossary, or Action Framework table for Micro sources.
 
 ### Archetype A: Argumentative & Conceptual (TED Talks, Video Essays, Keynotes)
 *Use when: A speaker presents a coherent thesis and defends it.*
@@ -130,7 +142,10 @@ To uphold Mortimer Adler's "comprehension before evaluation" without becoming an
 4. **Idiomatic English Exclusivity**:
    - Write all syntheses in modern, clear, accessible American English (`en-US`).
    - Use active voice, plain language, and concrete verbs (William Zinsser / Paul Graham standard).
-5. **Physical File Delivery**:
+5. **Hard Compression & Zero-Repetition Invariant**:
+   - Output word count MUST strictly stay $\le 50\%$ of source transcript word count (target 25%–40% for Micro, 20%–35% for Medium, 15%–25% for Deep). NEVER produce a digest longer than or nearly equal to the source.
+   - Each fact, example, or argument appears **once**. Never restate the same points across Executive Brief, Roadmap, Deep Dive, and closing tables.
+6. **Physical File Delivery**:
    - Save the primary digest to:
      ```text
      ${VAULT_DIR:-$HOME/Documents/AI_Workspace}/YouTube Digests/<Sanitized_Title>.md
@@ -187,6 +202,6 @@ digest: ~/Downloads/Lex_Fridman_410_Sam_Altman.en.srt
 2. **Title Sanitization**: 100% automatic extraction of clean titles from noisy filenames (stripping resolution tags, secondary language extensions).
 3. **Zero Network / GPU Friction**: Zero internet requests and 0% GPU utilization during local subtitle processing.
 4. **Archetype Precision**: 100% alignment between content structure (Argumentative vs. Interview vs. Tutorial) and chosen structural blueprint.
-5. **Information Density**: 100% removal of filler words, sponsor mentions, and engagement begging while adhering to quantified word-count budgets.
+5. **Information Density & Hard Compression**: 100% removal of filler words, sponsor mentions, and engagement begging; verified compression ratio $\le 50\%$ of source words (`wc -w` check) with zero cross-section repetition.
 6. **Epistemic Integrity**: Zero authorial bias inserted, with all speculative claims fenced under neutral attribution (`The speaker contends...`).
 7. **Physical Grounding**: Digest `.md` file verified on disk (`file:///...`) with non-zero byte size and triggered via `open`.
