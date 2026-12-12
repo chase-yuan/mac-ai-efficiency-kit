@@ -1,6 +1,6 @@
 ---
 name: zh-en-chat-translator
-description: "Trigger when user input starts with '>', '.', or '【中文】' (e.g. '> 今天有空吗', '. 收到稍后看', 'translate:', 'chat-translate:'). Translates Chinese colloquial chat into natural, idiomatic American English for chatting with native speakers, generates 1 recommended version, 6-10 tone variations, and nuance warnings, silently pipes the recommended version to macOS clipboard via pbcopy, and appends the log to Obsidian."
+description: "Translates colloquial Chinese chat into natural, idiomatic American English with 1 recommended version (auto-copied via pbcopy), 6-10 tone variations, nuance warnings, and Obsidian logging. Trigger on 'translate:', 'chat-translate:', '【中文】', or '>' / '.' ONLY when followed by a short single-line Chinese chat message. Do not use for Markdown blockquotes, code, or English text."
 ---
 
 # Zh-En Chat Translator

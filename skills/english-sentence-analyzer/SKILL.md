@@ -1,6 +1,6 @@
 ---
 name: english-sentence-analyzer
-description: "Trigger when user provides English text, sentences, or short paragraphs for intensive linguistic deconstruction (e.g. '精读', '分析句子', '逐句精读', 'sentence-analyze:', '#', '//'). Performs sentence-by-sentence intensive reading, GA/RP phonetic IPA transcription, literal and idiomatic translations, syntax tree breakdown, and CEFR B2+ vocabulary extraction, saving compact study notes to Obsidian."
+description: "Intensive English sentence linguistic deconstruction with GA/RP IPA phonetics, literal/idiomatic translations, syntax tree breakdown, and CEFR B2+ vocabulary saved to Obsidian. Trigger on '精读', '分析句子', '逐句精读', 'sentence-analyze:', 'en:', '#en'. Do not use for Markdown headings ('#') or code comments ('//')."
 ---
 
 # English Sentence Analyzer

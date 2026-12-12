@@ -98,7 +98,7 @@ flowchart TD
 
 | Skill Name | Mission & Engineering Deliverables | Triggers / Shortcuts |
 | :--- | :--- | :--- |
-| `english-sentence-analyzer` | **Sentence Anatomy & Deep Linguistic Deconstruction**: Delivers GA/RP IPA phonetic transcription, stress and connected speech guide, dual literal/idiomatic translations, syntax tree analysis, and CEFR B2+ vocabulary tables. | `sentence-analyze:`, `精读`, `分析句子`, Prefix `#`, `//` |
+| `english-sentence-analyzer` | **Sentence Anatomy & Deep Linguistic Deconstruction**: Delivers GA/RP IPA phonetic transcription, stress and connected speech guide, dual literal/idiomatic translations, syntax tree analysis, and CEFR B2+ vocabulary tables. | `sentence-analyze:`, `精读`, `分析句子`, `en:`, `#en` |
 | `youtube-digest` | **Video Subtitle Distillation Engine**: Grounded in Mortimer Adler's analytical reading and John Sweller's cognitive load ratio. Ingests local `.srt/.vtt/.txt` subtitles, purging conversational fluff while preserving real-world anchors. | `digest:`, `yt:`, `整理字幕`, `视频精读`, `分析字幕` |
 | `zh-en-chat-translator` | **Colloquial Chat Translator**: Translates colloquial Chinese into idiomatic American English, delivering 1 recommended version plus 6–10 tone variations with automatic `pbcopy` integration. | Prefix `>`, `.`, `【中文】` |
 

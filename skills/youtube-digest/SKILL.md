@@ -1,6 +1,6 @@
 ---
 name: youtube-digest
-description: "Autonomous YouTube video & subtitle distillation engine that transforms long, low-density video transcripts (or user-downloaded .srt, .vtt, .txt, .json subtitle files) into balanced, high-fidelity English reading notes without editorializing, opinion auditing, or lecturing. Trigger when user provides a local subtitle path or YouTube URL (e.g. 'digest:', 'yt:', '整理字幕', '油管整理', '视频精读', '分析字幕', '整理这个视频'). Employs Mortimer Adler's analytical reading, John Sweller's cognitive load ratio, and plain English principles to eliminate conversational fluff while preserving concrete case studies, causal mechanisms, and mental models in accessible, readable American English. Primary Golden Path: direct local subtitle file ingestion for 100% interception-proof reliability."
+description: "Distills YouTube subtitles (.srt, .vtt, .txt, .json) into concise, high-fidelity English reading notes without editorializing. Trigger on 'digest:', 'yt:', '整理字幕', '油管整理', '视频精读', '分析字幕', '整理这个视频', or local subtitle paths."
 ---
 
 # YouTube Digest: Video & Subtitle Distillation Engine

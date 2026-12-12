@@ -1,6 +1,6 @@
 ---
 name: essay-decoder
-description: "Deconstructs dense academic, economic, technical, philosophical, or industry essays into intuitive mental models with first-principles causal mechanisms, bifurcated epistemic boundary analysis (technical ∂D vs humanistic context), and practical action takeaways. Trigger when user says 'decode:', 'demystify:', '通俗解读', '文章解读', '白话拆解', '深度省流', '看不懂这篇文章', or provides a dense article/paper. Saves structured Markdown directly to ${VAULT_DIR:-$HOME/Documents/AI_Workspace}/English/Article Deconstructions/ and silently mounts into VMark workspace."
+description: "Deconstructs dense academic, economic, technical, philosophical, or industry essays into intuitive mental models with first-principles causal mechanisms, bifurcated epistemic boundary analysis (technical ∂D vs humanistic context), and practical action takeaways. Trigger when user says 'decode:', 'demystify:', '通俗解读', '文章解读', '白话拆解', '深度省流', '看不懂这篇文章', or provides a dense article/paper. Saves structured Markdown directly to ${VAULT_DIR:-$HOME/Documents/AI_Workspace}/English/Article Deconstructions/."
 ---
 
 # Essay Decoder & Epistemic Mental-Model Engine
@@ -39,5 +39,5 @@ Transform dense, jargon-laden essays, papers, and thought-leadership articles in
 
 1. **Information-Entropy Sizing**: Output depth mathematically matches proposition density ($N$), stripping 100% of academic filler without lossy causal truncation.
 2. **Language Parity**: Output body matches the source language by default.
-3. **Silent Background Mount**: Silently mount newly created notes into VMark workspace without stealing OS focus.
+3. **Clean File Delivery**: Save newly created Markdown notes directly to the target workspace folder and return a clickable file link.
 4. **Non-Blocking Notification**: Deliver a lightweight, non-intrusive background banner upon completion: `(osascript -e 'display notification "..." with title "..."' >/dev/null 2>&1 &)`.
