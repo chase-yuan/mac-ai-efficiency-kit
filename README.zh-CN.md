@@ -56,7 +56,6 @@ flowchart TD
     subgraph "macOS 原生交互与治理"
         MAC1["语音听写 / 粗放输入"] -->|"intent-architect (大管家)"| MAC2["同音错词自愈 & 三段式简报"]
         MAC3["长上下文会话"] -->|"context-distiller"| MAC4["300-600 Token 剪贴板秒级换窗口接力"]
-        MAC5["Markdown 编辑器"] -->|"vmark-tab-cleaner & vmark-chat-viewer"| MAC6["标签平滑治理 & 会话热同步"]
     end
 
     style ENG1 fill:#ffffff,stroke:#3b82f6,stroke-width:1.5px
@@ -68,21 +67,20 @@ flowchart TD
     style MED2 fill:#ffffff,stroke:#10b981,stroke-width:1.5px
     style MAC2 fill:#ffffff,stroke:#8b5cf6,stroke-width:1.5px
     style MAC4 fill:#ffffff,stroke:#8b5cf6,stroke-width:1.5px
-    style MAC6 fill:#ffffff,stroke:#8b5cf6,stroke-width:1.5px
 ```
 
 ---
 
-## 资产清单 (Asset Manifest - 19 项全量技能)
+## 资产清单 (Asset Manifest - 15 项通用技能)
 
 ### 1. 软件工程与架构纪律 (Software Engineering & Architecture)
 
 | 技能名称 | 核心职责与工程交付标准 | 触发前缀 / 快捷指令 |
 | :--- | :--- | :--- |
-| `dev-team` | **李笑来多 Agent 自主工程装配线**：Scout、Planner、Tester、Coder、Auditor、Releaser 六角色严格上下文隔离，执行红灯先于绿灯门禁、驳斥模式审计与单一发布人提交。 | `dev-team:`、`dev-team`、`开发团队`、`流水线开发` |
+| `dev-team` | **六角色多 Agent 自主工程装配线**：Scout、Planner、Tester、Coder、Auditor、Releaser 六角色严格上下文隔离，执行红灯先于绿灯门禁、驳斥模式审计与单一发布人提交。 | `dev-team:`、`dev-team`、`开发团队`、`流水线开发` |
 | `grill` | **代码库多维红队盘问引擎**：对目标工程执行并发死锁、状态边界漂移、输入注入隔离与单点失败模式对抗盘问，输出带真实行号与替换代码的缺陷清单。 | `grill:`、`grill`、`盘问代码`、`代码审计`、`代码红队` |
-| `tdd-guardian` **(升级)** | **自动化 TDD、前置探查与安全门禁**：复刻李笑来 TDD + ADR 规范，并强制前置探查本机环境/端口与外部真实样本，交付前自动过 SSRF/CORS/并发/有界缓存门禁。 | `架构`、`arch:`、`tdd:`、`dev:`、`做个小工具`、`写个插件`、`写个脚本` |
-| `nlpm` | **李笑来自然语言编程质检门禁**：对任何 Prompt、Skill 或 Agent 规范执行 100 分制静态代码质检，拦截模糊量词与无效修饰，守护 95+ 分数门禁。 | `nlpm:`、`/nlpm:score`、`提示词质检`、`优化Prompt` |
+| `tdd-guardian` **(升级)** | **自动化 TDD、前置探查与安全门禁**：严格执行 TDD + ADR 工程规范，强制前置探查本机环境/端口与外部真实样本，交付前自动过 SSRF/CORS/并发/有界缓存门禁。 | `架构`、`arch:`、`tdd:`、`dev:`、`做个小工具`、`写个插件`、`写个脚本` |
+| `nlpm` | **自然语言编程质检门禁 (NLPM)**：对任何 Prompt、Skill 或 Agent 规范执行 100 分制静态代码质检，拦截模糊量词与无效修饰，守护 95+ 分数门禁。 | `nlpm:`、`/nlpm:score`、`提示词质检`、`优化Prompt` |
 
 ### 2. 高阶认知与对抗决策 (Cognitive & Decision Engine)
 
@@ -102,8 +100,6 @@ flowchart TD
 | `english-sentence-analyzer` | **英语长难句逐句深度精读**：输出 GA/RP 国际音标、连读与重音标注、直译/意译双轨对照、主谓宾语法树解构与 CEFR B2+ 高阶词汇提炼，归档至笔记库。 | `sentence-analyze:`、`精读`、`分析句子`、前缀 `#`、`//` |
 | `youtube-digest` | **视频字幕高保真结构化研读**：结合 Adler 分析阅读法与 Sweller 认知负荷比例，清洗本地 `.srt`/`.vtt`/`.txt` 字幕中的口水话，保留核心推导链与真实案例。 | `digest:`、`yt:`、`整理字幕`、`视频精读`、`分析字幕` |
 | `zh-en-chat-translator` | **中英日常口语翻译器**：将中文口语即时意译为自然美式英语，提供 1 款推荐版 + 6–10 种语调变体与情境提示，推荐版自动吸入系统剪贴板。 | 前缀 `>`、`.`、`【中文】` |
-| `mochi-speaking-coach` **(新)** | **二语习得口语复盘教练**：直连 Mochi.app 提取口语对话，执行 Swain/Schmidt 中介语差距分析与 Krashen `i+1` 升级，自动回写表达库并归档 Obsidian。 | `复盘Mochi`、`复盘口语`、`mochi-review`、`mochi-coach` |
-| `audible-study-partner` **(新)** | **本地有声书苏格拉底伴读伙伴**：`< 15ms` 自动嗅探浏览器阅读器当前章节，引导深度费曼讨论并一键导出章节文本衔接 Anki 挖词。 | `讨论第<N>章`、`考考我`、`audible-study`、`audible-discuss` |
 
 ### 4. macOS 原生交互与会话治理 (macOS Native Productivity)
 
@@ -111,8 +107,6 @@ flowchart TD
 | :--- | :--- | :--- |
 | `intent-architect` | **意图架构大管家 (Lucky)**：针对 macOS 语音听写与拼音流输入的同音错别字进行底层自愈，合并碎片约束，输出极简 3 段式管家任务简报。 | `lucky`、`intent:`、`大管家` |
 | `context-distiller` | **上下文无损蒸馏与接力胶囊**：将超长对话上下文浓缩提纯为 300–600 Token 的状态胶囊，通过 `pbcopy` 静默写入系统剪贴板，支持跨窗口秒级接力。 | `compress:`、`handoff:`、`换窗口`、`继续` |
-| `vmark-tab-cleaner` | **Markdown 编辑器标签治理**：直连 VMark 官方 MCP 服务，自动存盘脏标签，平滑保留最近修改的 3–5 个窗口，秒级消除视觉噪音与内存泄露。 | `清理vmark`、`关掉多余窗口`、`vmark:clean` |
-| `vmark-chat-viewer` **(新)** | **聊天记录极速挂载器**：快速检索当前会话或最近修改的 Markdown 聊天记录，通过 MCP 服务实时在 VMark 编辑器中聚焦并热同步。 | `打开聊天记录`、`打开当前聊天`、`vmark:chat` |
 
 ### 5. 全局规范与排版硬契约 (Global Rules & Aesthetic Invariants)
 

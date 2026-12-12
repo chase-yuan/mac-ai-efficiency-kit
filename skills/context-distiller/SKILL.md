@@ -62,7 +62,7 @@ When resuming via `继续` or `resume` without arguments:
 2. **Concurrent Multi-Session Case**: If 2 or more distinct sessions were updated within the last 24 hours:
    - Execute `python3 ~/.gemini/config/skills/context-distiller/scripts/resume_finder.py --list`.
    - Render a 3-option candidate card containing index, title, relative time, turn count, and last prompt snippet.
-   - Await single-keystroke input (e.g. `1`) or keyword (e.g. `xianyu`).
+   - Await single-keystroke input (e.g. `1`) or keyword (e.g. `auth`).
 3. **Execution on Selection**: Load the chosen session, extract its Context Capsule, output a 3-line status card, and proceed with the pending task immediately.
 
 ---
@@ -94,19 +94,19 @@ compress: ${VAULT_DIR:-$HOME/Documents/AI_Workspace}/CLI Chats/2026/2026-08/2026
 ---
 
 ### 1. Objectives & Decisions
-- Objective: Launch interactive audiobook reader and implement customized book service on Xianyu.
+- Objective: Refactor the authentication service and migrate API endpoints to v2.
 - Decisions:
-  1. Architecture: Cloudflare Pages static hosting + Cloudflare R2 audio streaming.
-  2. Domain: Bind `lifeaka7.com`, no ICP required, global CDN acceleration.
-  3. Quality System: Integrate Li Xiaolai Multi-Agent model with NLPM linting.
+  1. Architecture: Stateless JWT access tokens + rotating refresh tokens in Redis.
+  2. Routing: Backward-compatible `/api/v1` proxy with deprecation headers.
+  3. Quality System: Enforce TDD + ADR workflow with NLPM prompt linting.
 
 ### 2. Artifact Inventory
-- `index.html` (file://${HOME}/Vault/Audible/index.html): Verified Ready (6 audiobooks deployed).
-- `course_notes` (file://${VAULT_DIR:-$HOME/Documents/AI_Workspace}/李笑来/持续学习李笑来/01笑来分享合集（更新）/): Verified Ready.
+- `auth_service.py` (file://${HOME}/Projects/my-web-app/src/auth_service.py): Verified Ready (unit tests passing).
+- `adr_004` (file://${VAULT_DIR:-$HOME/Documents/AI_Workspace}/docs/adr/0004-jwt-rotation.md): Verified Ready.
 
 ### 3. Tail Breakpoint & Next Action
-- Last Focus: Xianyu listing copy and operational compliance rules.
-- P0 Next Action: Record 15-second Sepia highlight demo video storyboard or configure domain DNS records.
+- Last Focus: Token revocation edge cases on concurrent refresh requests.
+- P0 Next Action: Implement Redis Lua lock for atomic refresh token rotation and run integration tests.
 ```
 *(Silent system execution: `echo "$CAPSULE_CONTENT" | pbcopy`)*
 
@@ -121,14 +121,14 @@ compress: ${VAULT_DIR:-$HOME/Documents/AI_Workspace}/CLI Chats/2026/2026-08/2026
 ```markdown
 Multiple active sessions detected. Select target session to resume:
 
-- [1] Xianyu Audiobook Customization (3 min ago | 30 turns)
-  > Focus: Listing copy and operational compliance rules...
-- [2] Li Xiaolai Mental Models & Context Distiller (just now | 10 turns)
+- [1] Auth Service & JWT Rotation (3 min ago | 30 turns)
+  > Focus: Token revocation edge cases on concurrent refresh requests...
+- [2] Context Distiller & NLPM Refactor (just now | 10 turns)
   > Focus: Building lossless context distillation agent...
-- [3] Audiobook Reader Deployment (1 hour ago | 15 turns)
-  > Focus: Cloudflare Pages and lifeaka7.com DNS setup...
+- [3] API Gateway Deployment (1 hour ago | 15 turns)
+  > Focus: Nginx reverse proxy and rate-limiting setup...
 
-Reply with index (e.g. 1) or keyword (e.g. Xianyu) to resume.
+Reply with index (e.g. 1) or keyword (e.g. Auth) to resume.
 ```
 
 ---

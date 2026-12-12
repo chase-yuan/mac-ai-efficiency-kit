@@ -50,7 +50,7 @@
      - Trigger Condition: Tier 1 exit code != 0, timeout > 45s, stdin wait, or rate limit detected.
      - Action: Call `manage_task(Action='kill')` on hanging process, then call `invoke_subagent` with `TypeName: "research"`, `Model: "pro"` in an isolated context.
 
-## 8. Mandatory NLPM Prompt Quality Gate (李笑来自然语言编程全量质检门禁)
+## 8. Mandatory NLPM Prompt Quality Gate (自然语言编程全量质检门禁)
 - **Zero Raw Prompts**: Every prompt, skill instruction (`SKILL.md`), agent persona, and system rule created or edited by the AI MUST be audited and scored using the NLPM framework (`~/.gemini/config/skills/nlpm/SKILL.md`) before deployment.
 - **Release Threshold**: The prompt artifact must achieve an NLPM Quality Score ≥ 95/100 (zero uncalibrated quantifiers, zero decorative fluff, 100% positive invariants, complete I/O contracts, and testable acceptance criteria).
 

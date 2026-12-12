@@ -1,6 +1,6 @@
 ---
 name: nlpm
-description: "Natural-Language Programming Manager (NLPM) based on Li Xiaolai's xiaolai/nlpm repository. Trigger when user says 'nlpm:', '/nlpm:score', '/nlpm:check', '/nlpm:fix', '/nlpm:test', 'nlpm', '自然语言编程', '提示词质检', '给提示词打分', '优化Prompt', or asks to lint, score, validate, or refactor natural-language artifacts (Skills, Agents, Prompts, AGENTS.md, CLAUDE.md)."
+description: "Natural-Language Programming Manager (NLPM) for static quality linting, scoring, and refactoring of natural-language artifacts. Trigger when user says 'nlpm:', '/nlpm:score', '/nlpm:check', '/nlpm:fix', '/nlpm:test', 'nlpm', '自然语言编程', '提示词质检', '给提示词打分', '优化Prompt', or asks to lint, score, validate, or refactor natural-language artifacts (Skills, Agents, Prompts, AGENTS.md, CLAUDE.md)."
 ---
 
 # NLPM: Natural-Language Programming Manager

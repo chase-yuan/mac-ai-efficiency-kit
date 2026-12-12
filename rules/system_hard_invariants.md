@@ -67,7 +67,7 @@ always_on: true
   ```
 - **Fail-Closed Remediation Circuit**: If verdict is `CONDITIONAL` or `REJECT`, automatically apply remediation diff and re-audit. Maximum remediation iterations = 2. If audit fails after 2 iterations, halt and emit blocking defect log to USER.
 
-## 8. Mandatory NLPM Prompt Quality Gate (李笑来自然语言编程全量质检门禁)
+## 8. Mandatory NLPM Prompt Quality Gate (自然语言编程全量质检门禁)
 - **Zero Raw Prompts**: Every prompt, skill instruction (`SKILL.md`), agent persona, and system rule created or edited by the AI MUST be audited and scored using the NLPM framework (`~/.gemini/config/skills/nlpm/SKILL.md`) before deployment.
 - **Release Threshold**: The prompt artifact must achieve an NLPM Quality Score ≥ 95/100 (zero uncalibrated quantifiers, zero decorative fluff, 100% positive invariants, complete I/O contracts, and testable acceptance criteria).
 

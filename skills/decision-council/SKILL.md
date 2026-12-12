@@ -43,7 +43,7 @@ flowchart TD
 
 ### Input
 ```text
-decision council: Should I quit my full-time job to sell custom audiobooks on Xianyu?
+decision council: Should I quit my full-time job to build an independent SaaS product?
 ```
 
 ### Output Payload

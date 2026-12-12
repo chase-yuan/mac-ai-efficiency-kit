@@ -1,6 +1,6 @@
 ---
 name: dev-team
-description: "Multi-agent autonomous engineering assembly line based on Li Xiaolai's dev-team architecture. Trigger when user says 'dev-team:', 'dev-team', '开发团队', '装配线开发', '流水线开发', 'agent-team', 'dev_team', or asks to develop complex features with strict role isolation (Scout, Planner, Tester, Coder, Auditor, Releaser). Enforces clean context boundaries, TDD red-to-green gates, refute-mode audits, and physical verification."
+description: "Multi-agent autonomous engineering assembly line with strict role isolation. Trigger when user says 'dev-team:', 'dev-team', '开发团队', '装配线开发', '流水线开发', 'agent-team', 'dev_team', or asks to develop complex features with strict role isolation (Scout, Planner, Tester, Coder, Auditor, Releaser). Enforces clean context boundaries, TDD red-to-green gates, refute-mode audits, and physical verification."
 ---
 
 # Dev-Team: Autonomous Multi-Agent Engineering Assembly Line

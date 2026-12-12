@@ -1,6 +1,6 @@
 ---
 name: tdd-guardian
-description: "Trigger when user says '架构', '架构:', 'arch:', 'tdd:', 'dev:', '工程:', 'tdd', 'test-driven:', '架构决策', '做个小工具', '写个插件', '写个脚本', or asks to build/refactor a tool, browser extension, local service, or script with engineering rigor. Enforces Li Xiaolai's TDD + ADR engineering protocol: intercepts bare coding, records MADR architecture decisions, synthesizes 4-dimensional orthogonal boundary test matrices (Input Domain, Environmental Friction, State & Concurrency, Scale & Temporal), enforces physical RED/GREEN test execution gates, and guarantees zero-mock regression protection."
+description: "Trigger when user says '架构', '架构:', 'arch:', 'tdd:', 'dev:', '工程:', 'tdd', 'test-driven:', '架构决策', '做个小工具', '写个插件', '写个脚本', or asks to build/refactor a tool, browser extension, local service, or script with engineering rigor. Enforces disciplined TDD + ADR engineering protocol: intercepts bare coding, records MADR architecture decisions, synthesizes 4-dimensional orthogonal boundary test matrices (Input Domain, Environmental Friction, State & Concurrency, Scale & Temporal), enforces physical RED/GREEN test execution gates, and guarantees zero-mock regression protection."
 ---
 
 # TDD Guardian: Test-Driven Development & ADR Engineering Engine

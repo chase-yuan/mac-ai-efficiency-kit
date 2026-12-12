@@ -13,7 +13,7 @@ Built on four proven industry frameworks:
 - **Mortimer Adler & Charles Van Doren (*How to Read a Book*)**: Analytical comprehension before evaluation. Decouple understanding from judgment. Zero opinion auditing, debunking, or moralizing.
 - **John Sweller (*Cognitive Load Theory*) & Chip/Dan Heath (*Made to Stick*)**: The Golden Ratio of density. 0% conversational fluff, 100% core propositions, grounded with 1–2 concrete real-world anchors per thesis to eliminate the "abstraction trap".
 - **William Zinsser (*On Writing Well*) & Paul Graham**: Lucid, vigorous American English with active verbs and natural reading rhythm.
-- **Li Xiaolai (李笑来) & NLPM Engineering**: Operational definitions, explicit causal mechanisms (`Condition -> Action -> Result`), and deterministic file contracts.
+- **NLPM Engineering & Concept Clarity**: Operational definitions, explicit causal mechanisms (`Condition -> Action -> Result`), and deterministic file contracts.
 
 ---
 

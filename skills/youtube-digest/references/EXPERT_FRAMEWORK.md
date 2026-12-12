@@ -46,9 +46,9 @@ Traditional summaries fail in one of two catastrophic ways:
 
 ---
 
-## 4. Li Xiaolai (李笑来) — *Concept Clarity & NLPM Engineering*
+## 4. NLPM Engineering — *Concept Clarity & Operational Definitions*
 
-> *"所谓的清晰思考，无非是概念清晰、分类明确、因果准确。"*
+> *"Clear thinking requires clear concepts, explicit boundaries, and deterministic causality."*
 
 ### Structural Protocol:
 1. **Operational Definitions**: When a speaker coins a new term or uses domain jargon in an idiosyncratic way, explicitly define its boundary conditions.
